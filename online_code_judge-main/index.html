@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVarrior</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Mobile Navigation -->
+    <nav class="floating-nav" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">⚡</div>
+                <span class="logo-text">CodeWarrior</span>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <!-- Navigation Menu -->
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#problems" class="nav-link" data-page="problems">Problems</a></li>
+                    <li><a href="#contests" class="nav-link" data-page="contests">Contests</a></li>
+                    <li><a href="#profile" class="nav-link" data-page="profile">Profile</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">🌙</button>
+                    <button class="btn btn-primary nav-cta">Sign Up</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="particles-container" id="particles"></div>
+    </div>
+
+    <!-- Home Page -->
+    <main class="page active" id="home">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="">
+                    <span class="badge-text">🚀 Join 47,832+ Elite Coders</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Elevate Your</span>
+                    <span class="title-line gradient-text">Coding Journey</span>
+                    <span class="title-line">to New Heights</span>
+                </h1>
+                <p class="hero-description">
+                    Experience the most advanced online judge platform with AI-powered insights,
+                    real-time contests, and a thriving community of passionate developers.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-magnetic" data-page="problems">Start Coding Now</button>
+                    <button class="btn btn-outline btn-ghost">Watch Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="47832">0</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="234567">0</div>
+                        <div class="stat-label">Problems Solved</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="156">0</div>
+                        <div class="stat-label">Contests Held</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="feature-card card-1">
+                        <div class="card-icon">🎯</div>
+                        <h3>Smart Practice</h3>
+                        <p>AI-curated problems</p>
+                    </div>
+                    <div class="feature-card card-2">
+                        <div class="card-icon">⚡</div>
+                        <h3>Real-time Judge</h3>
+                        <p>Instant feedback</p>
+                    </div>
+                    <div class="feature-card card-3">
+                        <div class="card-icon">🏆</div>
+                        <h3>Elite Contests</h3>
+                        <p>Global competitions</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="section-header">
+                <h2 class="section-title">Revolutionary Features</h2>
+                <p class="section-subtitle">Powered by cutting-edge technology for the modern developer</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item glass-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>AI-Powered Insights</h3>
+                    <p>Get personalized recommendations and detailed analysis of your coding patterns</p>
+                </div>
+                <div class="feature-item glass-card">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Real-time Collaboration</h3>
+                    <p>Code together with friends and learn from the global community</p>
+                </div>
+                <div class="feature-item glass-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Track your progress with beautiful visualizations and detailed metrics</p>
+                </div>
+                <div class="feature-item glass-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast Judge</h3>
+                    <p>Get results in milliseconds with our distributed judging system</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Problems Page -->
+    <main class="page" id="problems">
+        <div class="problems-header">
+            <h1 class="page-title">Problem Archive</h1>
+            <div class="search-container glass-card">
+                <input type="text" class="search-input" placeholder="Search problems..." id="problemSearch">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        
+        <div class="problems-layout">
+            <aside class="filters-sidebar glass-card">
+                <div class="filters-header">
+                    <h3>Filter Problems</h3>
+                    <button class="filters-toggle" id="filtersToggle">×</button>
+                </div>
+                <div class="filter-group">
+                    <label>Difficulty</label>
+                    <div class="filter-tags">
+                        <button class="filter-tag active" data-filter="all">All</button>
+                        <button class="filter-tag" data-filter="Easy">Easy</button>
+                        <button class="filter-tag" data-filter="Medium">Medium</button>
+                        <button class="filter-tag" data-filter="Hard">Hard</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Topics</label>
+                    <div class="filter-tags">
+                        <button class="filter-tag" data-filter="Array">Array</button>
+                        <button class="filter-tag" data-filter="String">String</button>
+                        <button class="filter-tag" data-filter="Dynamic Programming">DP</button>
+                        <button class="filter-tag" data-filter="Graph">Graph</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Mobile Filter Button -->
+            <button class="mobile-filter-btn" id="mobileFilterBtn">🎚️ Filters</button>
+
+            <div class="problems-grid">
+                <!-- Problems will be populated by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Problem Detail Page -->
+    <main class="page" id="problem-detail">
+        <div class="problem-layout">
+            <div class="problem-statement glass-card">
+                <div class="problem-header">
+                    <button class="back-btn" onclick="showPage('problems')">← Back</button>
+                    <h1 class="problem-title" id="problemTitle"></h1>
+                    <div class="problem-meta">
+                        <span class="difficulty-badge" id="problemDifficulty"></span>
+                        <div class="problem-stats">
+                            <span class="stat">👥 <span id="problemSubmissions"></span></span>
+                            <span class="stat">✅ <span id="problemSolved"></span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="problem-description" id="problemDescription"></div>
+                <div class="problem-examples" id="problemExamples"></div>
+            </div>
+            
+            <div class="code-editor-container glass-card">
+                <div class="editor-header">
+                    <select class="language-select" id="languageSelect">
+                        <option value="python">🐍 Python 3.9</option>
+                        <option value="java">☕ Java 17</option>
+                        <option value="cpp">⚡ C++ 17</option>
+                        <option value="javascript">🟨 Node.js 18</option>
+                    </select>
+                    <div class="editor-actions">
+                        <button class="btn btn-outline btn-sm" id="resetCode">Reset</button>
+                        <button class="btn btn-primary btn-sm btn-magnetic" id="runCode">
+                            <span class="btn-text">Run Code</span>
+                            <div class="btn-loader hidden">⚡</div>
+                        </button>
+                    </div>
+                </div>
+                <div class="code-editor" id="codeEditor">
+                    <textarea placeholder="Write your solution here..."></textarea>
+                </div>
+                <div class="results-panel" id="resultsPanel">
+                    <div class="results-header">
+                        <h3>Results</h3>
+                    </div>
+                    <div class="results-content" id="resultsContent">
+                        <p>Run your code to see results here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Page -->
+    <main class="page" id="profile">
+        <div class="profile-header glass-card">
+            <div class="profile-avatar">
+                <div class="avatar-circle">AJ</div>
+                <div class="avatar-status"></div>
+            </div>
+            <div class="profile-info">
+                <h1 class="profile-name">Alex Johnson</h1>
+                <p class="profile-username">@code_explorer</p>
+                <div class="profile-stats">
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">67</div>
+                        <div class="stat-label">Solved</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">1634</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">Streak</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">1247</div>
+                        <div class="stat-label">Rank</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-content">
+            <div class="profile-left">
+                <div class="achievements-section glass-card">
+                    <h3>Achievements</h3>
+                    <div class="badges-grid" id="badgesGrid">
+                        <!-- Badges populated by JS -->
+                    </div>
+                </div>
+
+                <div class="skills-section glass-card">
+                    <h3>Skills Progress</h3>
+                    <div class="skills-list" id="skillsList">
+                        <!-- Skills populated by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-right">
+                <div class="submissions-section glass-card">
+                    <h3>Recent Submissions</h3>
+                    <div class="submissions-list" id="submissionsList">
+                        <!-- Submissions populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Contests Page -->
+    <main class="page" id="contests">
+        <div class="contest-header">
+            <div class="contest-info glass-card">
+                <h1 class="contest-title">CodeVerse Weekly Challenge #47</h1>
+                <p class="contest-description">Join thousands of coders in this week's algorithmic battle</p>
+                <div class="contest-timer" id="contestTimer">
+                    <div class="timer-item">
+                        <div class="timer-number" id="hours">00</div>
+                        <div class="timer-label">Hours</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="minutes">00</div>
+                        <div class="timer-label">Minutes</div>
+                    </div>
+                    <div class="timer-item">
+                        <div class="timer-number" id="seconds">00</div>
+                        <div class="timer-label">Seconds</div>
+                    </div>
+                </div>
+                <div class="contest-meta">
+                    <span class="meta-item">👥 2,847 participants</span>
+                    <span class="meta-item">⏱️ 2.5 hours</span>
+                    <span class="meta-item">🏆 3 problems</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="contest-layout">
+            <div class="contest-problems glass-card">
+                <h3>Contest Problems</h3>
+                <div class="contest-problems-list" id="contestProblems">
+                    <!-- Contest problems populated by JS -->
+                </div>
+            </div>
+
+            <div class="leaderboard glass-card">
+                <h3>🏆 Live Leaderboard</h3>
+                <div class="leaderboard-list" id="leaderboardList">
+                    <!-- Leaderboard populated by JS -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
